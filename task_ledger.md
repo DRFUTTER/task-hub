@@ -90,23 +90,23 @@ The engagement initiated with a significant accumulation of technical and logist
 
 | Category | Task | Priority | Status | Est. (h) | Deadline | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Personal** | Career Profile Rewrite | 🟢 Low | Pending | 3.0 | **Thu evening draft** | Keep outside work hours. Draft block should be scheduled after work on Thursday this week. |
+| **Personal** | Career Profile Rewrite | 🟢 Low | Pending | 3.0 | **Thu evening draft** | [GH-1] Keep outside work hours. Draft block should be scheduled after work on Thursday this week. |
 
 ### **3. Operational & Logistics Backlog**
 
 | Category | Task | Priority | Status | Est. (h) | Deadline | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Work** | PR Master Batch | 🟠 High | Pending | 2.0+ | **Rolling queue (current batch due 2026-04-15)** | This remains a recurring queue because new PRs arrive weekly. Current unprocessed queue is 2 PRs due tomorrow; track concrete items separately and clear the queue, not the category. |
-| **Work** | ROS 2 Meeting Notes | 🟡 Medium | Pending | 2.0 | **Before next ROS 2 meeting** | Recurs every two weeks. Best completed in the off week; if the schedule is cramped, finish it 1-2 days before the meeting. Separate from the March 24 notes item that was already completed. |
-| **Work** | Send email to Talent Taiwan | 🟡 Medium | Pending | 0.5 | **This week** | Follow-up administrative action for the pension case. Use a shallow/admin block, not a deep-work slot. |
-| **Work** | Ask boss Yeh to make two head cable for demo | 🟡 Medium | Pending | 0.25 | **This week** | Short coordination task for the upcoming demo. Use a shallow/admin block. |
-| **Work** | Install dsh and test localization | 🟠 High | Pending | 2.0 | **This week** | Technical setup/testing task. Prefer a protected engineering block. |
-| **Work** | Fix P4 widow issue | 🟠 High | Pending | 3.0 | **This week** | User estimate: `2h` fix + `1h` testing. Reserve a real engineering block plus explicit test time. |
-| **Work** | Internal demo of radar localization in P6 | 🟠 High | Pending | 1.0 | **This week** | Schedule after the supporting demo-prep tasks are in better shape. |
-| **Work** | Calibration DRI Discussion (Crol) | 🟠 High | Pending | 0.5 | **2026-03-27** | Best completed Thu 15:15–15:45. |
-| **Work** | Accuracy Test — Map Correction + Scan Matching | 🟠 High | Pending | 4.0 | **Target complete by end of this week** | Not started yet. Still required as a separate task from the urban radar localization data measurement, and now takes priority over lower-value carryover once the urgent PRs are handled. |
-| **Work** | Candidate Interview Prep (Localization Team) | 🟡 Medium | Pending | 1.0 | **Before Fri 10:00 interview** | Prepare for the online candidate interview scheduled Friday 10:00-11:00. |
-| **Work** | Promotional Video Audios | 🟡 Medium | Pending | 2.0 | **2026-04-17** | Extra company task. Prefer outside-work morning blocks before 10:00 rather than core work hours. |
+| **Work** | PR Master Batch | 🟠 High | Pending | 2.0+ | **Rolling queue (current batch due 2026-04-15)** | [GH-2] This remains a recurring queue because new PRs arrive weekly. Current unprocessed queue is 2 PRs due tomorrow; track concrete items separately and clear the queue, not the category. |
+| **Work** | ROS 2 Meeting Notes | 🟡 Medium | Pending | 2.0 | **Before next ROS 2 meeting** | [GH-3] Recurs every two weeks. Best completed in the off week; if the schedule is cramped, finish it 1-2 days before the meeting. Separate from the March 24 notes item that was already completed. |
+| **Work** | Send email to Talent Taiwan | 🟡 Medium | Pending | 0.5 | **This week** | [GH-4] Follow-up administrative action for the pension case. Use a shallow/admin block, not a deep-work slot. |
+| **Work** | Ask boss Yeh to make two head cable for demo | 🟡 Medium | Pending | 0.25 | **This week** | [GH-5] Short coordination task for the upcoming demo. Use a shallow/admin block. |
+| **Work** | Install dsh and test localization | 🟠 High | Pending | 2.0 | **This week** | [GH-6] Technical setup/testing task. Prefer a protected engineering block. |
+| **Work** | Fix P4 widow issue | 🟠 High | Pending | 3.0 | **This week** | [GH-7] User estimate: `2h` fix + `1h` testing. Reserve a real engineering block plus explicit test time. |
+| **Work** | Internal demo of radar localization in P6 | 🟠 High | Pending | 1.0 | **This week** | [GH-8] Schedule after the supporting demo-prep tasks are in better shape. |
+| **Work** | Calibration DRI Discussion (Crol) | 🟠 High | Pending | 0.5 | **2026-03-27** | [GH-9] Best completed Thu 15:15–15:45. |
+| **Work** | Accuracy Test — Map Correction + Scan Matching | 🟠 High | Pending | 4.0 | **Target complete by end of this week** | [GH-10] Not started yet. Still required as a separate task from the urban radar localization data measurement, and now takes priority over lower-value carryover once the urgent PRs are handled. |
+| **Work** | Candidate Interview Prep (Localization Team) | 🟡 Medium | Pending | 1.0 | **Before Fri 10:00 interview** | [GH-11] Prepare for the online candidate interview scheduled Friday 10:00-11:00. |
+| **Work** | Promotional Video Audios | 🟡 Medium | Pending | 2.0 | **2026-04-17** | [GH-12] Extra company task. Prefer outside-work morning blocks before 10:00 rather than core work hours. |
 
 ---
 

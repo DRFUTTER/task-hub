@@ -1,0 +1,5 @@
+.github_config.json
+.current_session.json
+.system_generated/
+__pycache__/
+*.log
